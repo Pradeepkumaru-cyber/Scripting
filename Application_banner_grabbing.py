@@ -77,3 +77,6 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+
+#To run this program example cmd : python Application_banner_grabbing.py -H <target host> -p <ports>
