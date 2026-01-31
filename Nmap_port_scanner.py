@@ -20,3 +20,5 @@ if tgtHost is None or tgtPort is None:
 
 print(f"Target Host: {tgtHost}")
 print(f"Target Port: {tgtPort}")
+
+#To run run this command  python Nmap_port_scanner.py -H <target host> -p <ports>
